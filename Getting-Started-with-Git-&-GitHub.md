@@ -6,3 +6,4 @@
 ### Why Git & GitHub?
 
 ### A Few Resources for Getting Started
+- [Happy Git and GitHub for the useR](http://happygitwithr.com/)
