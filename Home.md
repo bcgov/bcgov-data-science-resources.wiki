@@ -2,9 +2,15 @@ Welcome to the **bcgov-data-science-resources** wiki!
 
 Here you will find resources for getting started or doing data science in the B.C. Government.
 
-## Table of Contents
+## Quick Links
 
-### [R](https://www.r-project.org/) & [RStudio](https://www.rstudio.com/):
+### R & RStudio
+- [Learning R & RStudio]()
+- [Installing R & RStudio on a BCGov Computer](https://github.com/bcgov/bcgov-data-science-resources/wiki/Installing-R-&-RStudio)
 
-- [Installing R & RStudio on a B.C. Government computer](https://github.com/bcgov/bcgov-data-science-resources/wiki/Installing-R-&-RStudio)
+### git & GitHub
+- [Learning git & GitHub]()
+- The [BC Policy Framework For GitHub](https://github.com/bcgov/BC-Policy-Framework-For-GitHub) and the ["Cheatsheet"](https://github.com/bcgov/BC-Policy-Framework-For-GitHub/blob/master/BC-Gov-Org-HowTo/Cheatsheet.md)
 
+### Troubleshooting
+- [Using View() is very slow - RStudio v1.1.336](https://github.com/bcgov/bcgov-data-science-resources/wiki/RStudio:-Using-View()-is-very-slow)
