@@ -1,6 +1,6 @@
 Welcome to the **bcgov-data-science-resources** wiki!
 
-Here you will find resources for getting started with (programmatic) data science in the B.C. Government.
+This wiki is the home of resources for getting started with (programmatic) data science in the B.C. Government.
 
 ## Quick Links
 
