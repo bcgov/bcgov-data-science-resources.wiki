@@ -1,8 +1,8 @@
-### What are git & GitHub?
+### What are Git & GitHub?
 
-- [git](https://git-scm.com/) is is a free and open source distributed version control system. 
+- [Git](https://git-scm.com/) is is a free and open source distributed version control system. 
 - [GitHub](https://github.com/) is a Web-based Git version control repository hosting service. It is mostly used for computer code. It offers all of the distributed version control and source code management functionality of Git as well as adding its own features.
 
-### Why git & GitHub?
+### Why Git & GitHub?
 
 ### A Few Resources for Getting Started
