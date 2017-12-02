@@ -9,7 +9,7 @@ Here you will find resources for getting started or doing data science in the B.
 - [Installing R & RStudio on a BCGov Computer](https://github.com/bcgov/bcgov-data-science-resources/wiki/Installing-R-&-RStudio)
 
 ### git & GitHub
-- [Learning git & GitHub]()
+- [Learning git & GitHub](https://github.com/bcgov/bcgov-data-science-resources/wiki/Learning-git-&-GitHub)
 - The [BC Policy Framework For GitHub](https://github.com/bcgov/BC-Policy-Framework-For-GitHub) and the ["Cheatsheet"](https://github.com/bcgov/BC-Policy-Framework-For-GitHub/blob/master/BC-Gov-Org-HowTo/Cheatsheet.md)
 
 ### Troubleshooting
