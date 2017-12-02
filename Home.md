@@ -4,14 +4,14 @@ Here you will find resources for getting started or doing data science in the B.
 
 ## Quick Links
 
-### Open Science & Reprodicible Analyses
+### Why Open Science & Reprodicible Analyses?
 
 ### R & RStudio
-- [Learning R & RStudio](https://github.com/bcgov/bcgov-data-science-resources/wiki/Learning-R-&-RStudio)
+- [Getting Started with R & RStudio](https://github.com/bcgov/bcgov-data-science-resources/wiki/Learning-R-&-RStudio)
 - [Installing R & RStudio on a BCGov Computer](https://github.com/bcgov/bcgov-data-science-resources/wiki/Installing-R-&-RStudio)
 
-### git & GitHub
-- [Learning git & GitHub](https://github.com/bcgov/bcgov-data-science-resources/wiki/Learning-git-&-GitHub)
+### Git & GitHub
+- [Getting Started with Git & GitHub](https://github.com/bcgov/bcgov-data-science-resources/wiki/Learning-git-&-GitHub)
 - The [BC Policy Framework For GitHub](https://github.com/bcgov/BC-Policy-Framework-For-GitHub) and the ["Cheatsheet"](https://github.com/bcgov/BC-Policy-Framework-For-GitHub/blob/master/BC-Gov-Org-HowTo/Cheatsheet.md)
 
 ### Troubleshooting
