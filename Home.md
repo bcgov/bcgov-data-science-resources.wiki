@@ -5,7 +5,7 @@ Here you will find resources for getting started or doing data science in the B.
 ## Quick Links
 
 ### R & RStudio
-- [Learning R & RStudio]()
+- [Learning R & RStudio](https://github.com/bcgov/bcgov-data-science-resources/wiki/Learning-R-&-RStudio)
 - [Installing R & RStudio on a BCGov Computer](https://github.com/bcgov/bcgov-data-science-resources/wiki/Installing-R-&-RStudio)
 
 ### git & GitHub
