@@ -55,7 +55,7 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
   # Commit - 'Sometimes a graph is more informative than a table'
   ```
 
-5. Push - do authorization: https://gist.github.com/ateucher/4634038875263d10fb4817e5ad3d332f
+5. Push (and setup authorization): https://gist.github.com/ateucher/4634038875263d10fb4817e5ad3d332f
 
     1. Turn on the credential helper to cache your credentials (so you only need to do this once):
 
@@ -70,3 +70,18 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
         ```
 
     2. [Set up a personal access token](https://help.github.com/articles/creating-an-access-token-for-command-line-use) for accessing GitHub repositories - I recommend giving it `gist`, `repo`, and `user` scope. *Make sure you copy the token now as you won't be able to later*
+    3. Add, commit, and push your changes:
+        ```
+        git push -u origin master
+        ```
+
+        At this point you'll be asked for your username and password. Enter your username, then in the password prompt *paste your Personal Access Token you created in step 2*. (Note: in the Windows git bash shell, paste with Shift+Insert or right-click -> paste)
+
+    4. Now push AGAIN.
+        ```
+        git push
+        ```
+    
+        You should NOT be asked for your username and password, instead you should see `Everything up-to-date`.
+
+    5. Rejoice!
