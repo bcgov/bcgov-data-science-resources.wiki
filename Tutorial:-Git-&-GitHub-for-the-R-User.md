@@ -3,7 +3,7 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
 ## Prerequisites
 - R and RStudio installed
 - [Git installed](https://git-scm.com/downloads)
-    - the new git for Windows (v 2.15.1 or higher) has an installation option for what editor you would like to use - select *Nano*. If you have an older version of git I recommend reinstalling git and choosing *Nano* as your git editor instead of *Vim* (the default) - it will save you much pain.
+    - *Note:* the new git for Windows (v 2.15.1 or higher) has an installation option for what editor you would like to use - select **Nano**. If you have an older version of git I recommend reinstalling git and choosing *Nano* as your git editor instead of **Vim** (the default) - it will save you much pain.
 - GitHub account, with [Two-Factor Authentication enabled](https://help.github.com/articles/securing-your-account-with-two-factor-authentication-2fa/) and both personal and work email on account (or just work email)
 - Read the BC Policy Framework [cheatsheet](https://github.com/bcgov/BC-Policy-Framework-For-GitHub/blob/master/BC-Gov-Org-HowTo/Cheatsheet.md)
 - Read [Git and GitHub are not the same thing](https://jahya.net/blog/git-vs-github/)
