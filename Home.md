@@ -4,8 +4,6 @@ This wiki is the home of resources for getting started with (programmatic) data 
 
 ## Wiki Table of Contents
 
-<!--### Why Open Science & Reprodicible Analyses?-->
-
 ### R & RStudio
 - [Installing R & RStudio on a BCGov Computer](https://github.com/bcgov/bcgov-data-science-resources/wiki/Installing-R-&-RStudio)
 - [Getting Started with R & RStudio](https://github.com/bcgov/bcgov-data-science-resources/wiki/Getting-Started-with-R-&-RStudio)
