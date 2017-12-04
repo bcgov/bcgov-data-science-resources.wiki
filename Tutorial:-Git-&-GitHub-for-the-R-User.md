@@ -33,27 +33,27 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
   - Commit these as first commit
 
 5. Create a new R file, and build up a short script with 2-3 commits (simple tidyverse dplyr/ggplot2 stuff) - use terminal and RStudio side by side:
-```r
-library(dplyr)
-library(ggplot2)
+  ```r
+  library(dplyr)
+  library(ggplot2)
+  
+  data("mtcars")
+  
+  glimpse(mtcars)
+  
+  # Commit - 'Load libraries and load data'
+  
+  mtcars_summary <- group_by(mtcars, cyl) %>% 
+    summarise(mean_displ = mean(disp), 
+              mean_hp = mean(hp))
 
-data("mtcars")
-
-glimpse(mtcars)
-
-# Commit - 'Load libraries and load data'
-
-mtcars_summary <- group_by(mtcars, cyl) %>% 
-  summarise(mean_displ = mean(disp), 
-            mean_hp = mean(hp))
-
-# Commit - 'summarize disp and hp by cyl'
-
-ggplot(mtcars, aes(x = disp, y = hp, colour = cyl)) + 
-  geom_point()
-
-# Commit - 'Sometimes a graph is more informative than a table'
-```
+  # Commit - 'summarize disp and hp by cyl'
+  
+  ggplot(mtcars, aes(x = disp, y = hp, colour = cyl)) + 
+    geom_point()
+  
+  # Commit - 'Sometimes a graph is more informative than a table'
+  ```
 
 5. Push - do authorization: https://gist.github.com/ateucher/4634038875263d10fb4817e5ad3d332f
 
