@@ -7,4 +7,3 @@
 
 ### A Few Resources for Getting Started
 - [Git and GitHub learning resources](https://help.github.com/articles/git-and-github-learning-resources/)
-- [Happy Git and GitHub for the useR](http://happygitwithr.com/)
