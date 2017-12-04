@@ -58,7 +58,7 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
     # Commit - 'Sometimes a graph is more informative than a table'
     ```
 
-5. Push (and setup authorization to push to GitHub)
+6. Push (and setup authorization to push to GitHub)
 
     1. Turn on the credential helper to cache your credentials (so you only need to do this once):
 
@@ -89,6 +89,6 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
 
     5. Look at the page on GitHub and rejoice!
 
-6. Once more to practice: Edit the `README.md` file to say what your repository is about, then `add`, `commit`, and `push`
+7. Once more to practice: Edit the `README.md` file to say what your repository is about, then `add`, `commit`, and `push`
 
 ### Example 2: Opening a repo with bcgovr
