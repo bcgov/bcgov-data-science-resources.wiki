@@ -28,7 +28,7 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
         git clone [paste the url here]
         ```
         _Note: in the Windows git bash shell, paste with Shift+Insert or right-click -> paste_
-    - this creates a new directory with the same name as your repo, and pulls down whatever is in the repository on GitHub (this time just the README.md)
+    - this creates a new directory with the same name as your repo, and pulls down whatever is in the repository on GitHub (this time just the `README.md` file)
 4. Create an RStudio project in the new director
     - This adds a `.Rproj` file, and a `.gitignore` file (explain the `.gitignore` file)
     - Commit these as first commit
@@ -87,4 +87,4 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
 
     5. Look at the page on GitHub and rejoice!
 
-6. Once more to practice: Edit the README.md to say what your repository is about, then `add`, `commit`, and `push`
+6. Once more to practice: Edit the `README.md` file to say what your repository is about, then `add`, `commit`, and `push`
