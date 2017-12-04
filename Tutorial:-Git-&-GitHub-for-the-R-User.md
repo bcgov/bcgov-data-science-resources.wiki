@@ -20,7 +20,39 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
   git config -g user.name "My Name"
   ```
 
-2. GitHub - create repo in personal account
+2. GitHub - create repo in personal account (check initialize with a README.md)
 3. Clone the repo we just created (using the command line, then show in RStudio)
-4. add and commit 2-3x (simple tidyverse dplyr/ggplot2 stuff) - use terminal and RStudio side by side
+  - on the repo page in GitHub, click "clone or dowload" and copy the url
+  - in the shell:
+    ```
+    git clone [paste the url here]
+    ```
+  - this creates a new directory with the same name as your repo, and pulls down whatever is in the repository on GitHub (this time just the README.md)
+4. Create an RStudio project in the new director
+  - This adds a `.Rproj` file, and a `.gitignore` file (explain the `.gitignore` file)
+  - Commit these as first commit
+
+5. Create a new R file, and build up a short script with 2-3 commits (simple tidyverse dplyr/ggplot2 stuff) - use terminal and RStudio side by side:
+```r
+library(dplyr)
+library(ggplot2)
+
+data("mtcars")
+
+glimpse(mtcars)
+
+# Commit - 'Load libraries and load data'
+
+mtcars_summary <- group_by(mtcars, cyl) %>% 
+  summarise(mean_displ = mean(disp), 
+            mean_hp = mean(hp))
+
+# Commit - 'summarize disp and hp by cyl'
+
+ggplot(mtcars, aes(x = disp, y = hp, colour = cyl)) + 
+  geom_point()
+
+# Commit - 'Sometimes a graph is more informative than a table'
+```
+
 5. Push - do authorization: https://gist.github.com/ateucher/4634038875263d10fb4817e5ad3d332f
