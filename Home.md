@@ -9,6 +9,8 @@ This wiki is the home of resources for getting started with (programmatic) data 
 ### R & RStudio
 - [Getting Started with R & RStudio](https://github.com/bcgov/bcgov-data-science-resources/wiki/Getting-Started-with-R-&-RStudio)
 - [Installing R & RStudio on a BCGov Computer](https://github.com/bcgov/bcgov-data-science-resources/wiki/Installing-R-&-RStudio)
+- [bcgovr](https://github.com/bcgov/bcgovr): 
+An R package to support development of R-based projects & packages following bcgov open source policies
 
 ### Git & GitHub
 - [Getting Started with Git & GitHub](https://github.com/bcgov/bcgov-data-science-resources/wiki/Getting-Started-with-Git-&-GitHub)
