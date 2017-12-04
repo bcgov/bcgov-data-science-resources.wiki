@@ -4,7 +4,7 @@
 - [GitHub](https://github.com/) is a Web-based Git version control repository hosting service. It is mostly used for computer code. It offers all of the distributed version control and source code management functionality of Git as well as adding its own features.
 
 ### Why Git & GitHub?
-- [Git and GitHub are not the same thing](https://jahya.net/blog/git-vs-github/)
+- [Excuse me, do you have a moment to talk about version control?](https://peerj.com/preprints/3159/) 
 
 ### A Few Resources for Getting Started
 - [Git and GitHub learning resources](https://help.github.com/articles/git-and-github-learning-resources/)
