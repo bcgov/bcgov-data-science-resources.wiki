@@ -8,5 +8,5 @@
 
 ### A Few Resources for Getting Started
 - [Git and GitHub learning resources](https://help.github.com/articles/git-and-github-learning-resources/)
-- [Learn Git in 15 minutes](https://try.github.io/levels/1/challenges/1)
 - [On-demand course in GitHub basics](https://github.com/blog/2245-are-you-new-around-here-introducing-an-on-demand-course-in-github-basics)
+- [Learn Git in 15 minutes](https://try.github.io/levels/1/challenges/1)
