@@ -9,51 +9,51 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
 - Read [Git and GitHub are not the same thing](https://jahya.net/blog/git-vs-github/)
 
 ## Slides 
-  - what is git, how is it different from GitHub
-  - BCGov Github Policy Framework ([cheatsheet](https://github.com/bcgov/BC-Policy-Framework-For-GitHub/blob/master/BC-Gov-Org-HowTo/Cheatsheet.md))
+- what is git, how is it different from GitHub
+- BCGov Github Policy Framework ([cheatsheet](https://github.com/bcgov/BC-Policy-Framework-For-GitHub/blob/master/BC-Gov-Org-HowTo/Cheatsheet.md))
   
 ## Git tutorial
 1. Open bash (git shell)
-1. Local configuration: Set up git globally with our username and email address; these are things that will apply to all repos we create:
-  ```
-  git config --global user.name 'Firstname Lastname'
-  git config --global user.email 'firstname.lastname@gov.bc.ca'
-  ```
+2. Local configuration: Set up git globally with our username and email address; these are things that will apply to all repos we create:
+    ```
+    git config --global user.name 'Firstname Lastname'
+    git config --global user.email 'firstname.lastname@gov.bc.ca'
+    ```
 
-2. GitHub - create repo in personal account (check initialize with a README.md)
-3. Clone the repo we just created (using the command line, then show in RStudio)
-  - on the repo page in GitHub, click "clone or dowload" and copy the url
-  - in the shell:
-    ```
-    git clone [paste the url here]
-    ```
-  - this creates a new directory with the same name as your repo, and pulls down whatever is in the repository on GitHub (this time just the README.md)
+3. GitHub - create repo in personal account (check initialize with a README.md)
+4. Clone the repo we just created (using the command line, then show in RStudio)
+    - on the repo page in GitHub, click "clone or dowload" and copy the url
+    - in the shell:
+        ```
+        git clone [paste the url here]
+        ```
+    - this creates a new directory with the same name as your repo, and pulls down whatever is in the repository on GitHub (this time just the README.md)
 4. Create an RStudio project in the new director
-  - This adds a `.Rproj` file, and a `.gitignore` file (explain the `.gitignore` file)
-  - Commit these as first commit
+    - This adds a `.Rproj` file, and a `.gitignore` file (explain the `.gitignore` file)
+    - Commit these as first commit
 
 5. Create a new R file, and build up a short script with 2-3 commits (simple tidyverse dplyr/ggplot2 stuff) - use terminal and RStudio side by side:
-  ```r
-  library(dplyr)
-  library(ggplot2)
+    ```r
+    library(dplyr)
+    library(ggplot2)
+    
+    data("mtcars")
+    
+    glimpse(mtcars)
+    
+    # Commit - 'Load libraries and load data'
+    
+    mtcars_summary <- group_by(mtcars, cyl) %>% 
+      summarise(mean_displ = mean(disp), 
+                mean_hp = mean(hp))
   
-  data("mtcars")
-  
-  glimpse(mtcars)
-  
-  # Commit - 'Load libraries and load data'
-  
-  mtcars_summary <- group_by(mtcars, cyl) %>% 
-    summarise(mean_displ = mean(disp), 
-              mean_hp = mean(hp))
-
-  # Commit - 'summarize disp and hp by cyl'
-  
-  ggplot(mtcars, aes(x = disp, y = hp, colour = cyl)) + 
-    geom_point()
-  
-  # Commit - 'Sometimes a graph is more informative than a table'
-  ```
+    # Commit - 'summarize disp and hp by cyl'
+    
+    ggplot(mtcars, aes(x = disp, y = hp, colour = cyl)) + 
+      geom_point()
+    
+    # Commit - 'Sometimes a graph is more informative than a table'
+    ```
 
 5. Push (and setup authorization): https://gist.github.com/ateucher/4634038875263d10fb4817e5ad3d332f
 
