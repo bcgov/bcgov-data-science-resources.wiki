@@ -2,7 +2,7 @@ Welcome to the **bcgov-data-science-resources** wiki!
 
 This wiki is the home of resources for getting started with (programmatic) data science in the B.C. Government.
 
-## Quick Links
+## Wiki Table of Contents
 
 <!--### Why Open Science & Reprodicible Analyses?-->
 
@@ -11,12 +11,16 @@ This wiki is the home of resources for getting started with (programmatic) data 
 - [Getting Started with R & RStudio](https://github.com/bcgov/bcgov-data-science-resources/wiki/Getting-Started-with-R-&-RStudio)
 
 ### Git & GitHub
-- The [B.C. Policy Framework For GitHub](https://github.com/bcgov/BC-Policy-Framework-For-GitHub) and the quick reference ["cheatsheet"](https://github.com/bcgov/BC-Policy-Framework-For-GitHub/blob/master/BC-Gov-Org-HowTo/Cheatsheet.md)
 - [Getting Started with Git & GitHub](https://github.com/bcgov/bcgov-data-science-resources/wiki/Getting-Started-with-Git-&-GitHub)
-
-### Git & GitHub for **R** Users
-- [bcgovr](https://github.com/bcgov/bcgovr): 
-An R package to support development of R-based projects & packages following bcgov open source policies
+- [Git & GitHub for **R** Users](https://github.com/bcgov/bcgov-data-science-resources/wiki/Git-&-GitHub-for-R-Users)
 
 ### Troubleshooting
 - [Using View() is very slow - RStudio v1.1.336](https://github.com/bcgov/bcgov-data-science-resources/wiki/RStudio:-Using-View()-is-very-slow)
+<br/>
+
+## Quick Links
+- The [B.C. Policy Framework For GitHub](https://github.com/bcgov/BC-Policy-Framework-For-GitHub) and the quick reference ["cheatsheet"](https://github.com/bcgov/BC-Policy-Framework-For-GitHub/blob/master/BC-Gov-Org-HowTo/Cheatsheet.md)
+- [bcgovr](https://github.com/bcgov/bcgovr): 
+An R package to support development of R-based projects & packages following bcgov open source policies
+<br />
+
