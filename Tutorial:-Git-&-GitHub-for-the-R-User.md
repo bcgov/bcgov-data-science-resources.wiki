@@ -14,7 +14,7 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
   
 ## Git tutorial
 1. Open bash (git shell)
-2. Local configuration: Set up git globally with our username and email address; these are things that will apply to all repos we create:
+2. Local configuration: Set up git globally with our username and email address; these are things that will apply to all repos we create, and this information will be stored with every commit we make:
     ```
     git config --global user.name 'Firstname Lastname'
     git config --global user.email 'firstname.lastname@gov.bc.ca'
