@@ -13,7 +13,14 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
   - BCGov Github Policy Framework ([cheatsheet](https://github.com/bcgov/BC-Policy-Framework-For-GitHub/blob/master/BC-Gov-Org-HowTo/Cheatsheet.md))
   
 ## Git tutorial
-1. Local config: user.email, user.password
+1. Local configuration.
+  - Must do some stuff to set up git globally with our username and email address; these are things that will apply to all repos:
+  ```
+  git config -g user.email "my.email@gov.bc.ca"
+  git config -g user.name "My Name"
+  ```
+   
+
 2. GitHub - create repo in personal account
 3. git clone
 4. add and commit 2-3x (simple tidyverse dplyr/ggplot2 stuff) - use terminal and RStudio side by side
