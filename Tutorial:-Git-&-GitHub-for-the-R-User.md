@@ -91,7 +91,7 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
 
 8. Edit the `README.md` file _on GitHub_ to say what your repository is about.
 
-9. Now our local copy of the repo is _behind_ the origin.
+9. Now our local copy of the repo is _behind_ the origin, so we need to update our local clone:
     ```
     git pull
     ```
