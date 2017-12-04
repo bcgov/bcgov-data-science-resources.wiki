@@ -22,7 +22,7 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
 
 3. GitHub - create repo in personal account (check initialize with a README.md)
 4. Clone the repo we just created (using the command line, then show in RStudio)
-    - on the repo page in GitHub, click "clone or dowload" and copy the url
+    - on the repo page in GitHub, click "clone or download" and copy the url
     - in the shell:
         ```
         git clone [paste the url here]
@@ -44,7 +44,8 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
     
     # Commit - 'Load libraries and load data'
     
-    mtcars_summary <- group_by(mtcars, cyl) %>% 
+    mtcars_summary <- mtcars %>%
+      group_by(cyl) %>% 
       summarise(mean_displ = mean(disp), 
                 mean_hp = mean(hp))
   
