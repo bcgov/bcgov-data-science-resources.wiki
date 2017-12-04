@@ -27,6 +27,7 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
         ```
         git clone [paste the url here]
         ```
+        _Note: in the Windows git bash shell, paste with Shift+Insert or right-click -> paste_
     - this creates a new directory with the same name as your repo, and pulls down whatever is in the repository on GitHub (this time just the README.md)
 4. Create an RStudio project in the new director
     - This adds a `.Rproj` file, and a `.gitignore` file (explain the `.gitignore` file)
@@ -75,7 +76,7 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
         git push -u origin master
         ```
 
-        At this point you'll be asked for your username and password. Enter your username, then in the password prompt *paste your Personal Access Token you created in step 2*. (Note: in the Windows git bash shell, paste with Shift+Insert or right-click -> paste)
+        At this point you'll be asked for your username and password. Enter your username, then in the password prompt *paste your Personal Access Token you created in step 2*. (_Note: in the Windows git bash shell, paste with Shift+Insert or right-click -> paste_)
 
     4. Now push AGAIN.
         ```
