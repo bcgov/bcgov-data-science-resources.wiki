@@ -3,11 +3,11 @@
 - [RStudio](https://www.rstudio.com/) is an integrated development environment (IDE) for R&mdash;including a console, text editor that supports direct code execution, as well as tools for plotting, history, debugging and workspace management.
 
 ### Why R & RStudio?
-- [Excel vs R: A Brief Introduction to R](https://www.jessesadler.com/post/excel-vs-r/)
-- [How do you convince other people to use R?](https://simplystatistics.org/2017/10/30/how-do-you-convince-others-to-use-r/)
+- [Excel vs R: A Brief Introduction to R](https://www.jessesadler.com/post/excel-vs-r/) (*Jesse Sadler*)
+- [How do you convince other people to use R?](https://simplystatistics.org/2017/10/30/how-do-you-convince-others-to-use-r/) (*Roger Peng*)
 
 ### A Few Resources for Getting Started
-- The [R for Data Science](http://r4ds.had.co.nz/) book
+- [R for Data Science](http://r4ds.had.co.nz/) (*Garret Grolemund & Hadley Wickham*)
 - [RStudio Online learning](https://www.rstudio.com/online-learning/)
 - Online Courses (e.g. [Coursera](https://www.coursera.org/courses?languages=en&query=R) and [DataCamp](https://www.datacamp.com/))
 
