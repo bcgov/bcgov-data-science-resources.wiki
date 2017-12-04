@@ -56,3 +56,17 @@ ggplot(mtcars, aes(x = disp, y = hp, colour = cyl)) +
 ```
 
 5. Push - do authorization: https://gist.github.com/ateucher/4634038875263d10fb4817e5ad3d332f
+
+   1. Turn on the credential helper to cache your credentials (so you only need to do this once):
+
+    a. Windows ([more detailed instructions here](https://help.github.com/articles/caching-your-github-password-in-git/#platform-windows)):
+    ```
+    git config --global credential.helper wincred
+    ```
+    
+    b. Mac ([more detailed instructions here](https://help.github.com/articles/caching-your-github-password-in-git/#platform-mac)): 
+    ```
+    git config --global credential.helper osxkeychain
+    ```
+
+4. [Set up a personal access token](https://help.github.com/articles/creating-an-access-token-for-command-line-use) for accessing GitHub repositories - I recommend giving it `gist`, `repo`, and `user` scope. *Make sure you copy the token now as you won't be able to later*
