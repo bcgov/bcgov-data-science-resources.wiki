@@ -13,6 +13,7 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
 - BCGov Github Policy Framework ([cheatsheet](https://github.com/bcgov/BC-Policy-Framework-For-GitHub/blob/master/BC-Gov-Org-HowTo/Cheatsheet.md))
   
 ## Git tutorial
+### Example 1
 1. Open bash (git shell)
 2. Local configuration: Set up git globally with our username and email address; these are things that will apply to all repos we create, and this information will be stored with every commit we make:
     ```
@@ -89,3 +90,5 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
     5. Look at the page on GitHub and rejoice!
 
 6. Once more to practice: Edit the `README.md` file to say what your repository is about, then `add`, `commit`, and `push`
+
+### Example 2: Opening a repo with bcgovr
