@@ -55,7 +55,7 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
     # Commit - 'Sometimes a graph is more informative than a table'
     ```
 
-5. Push (and setup authorization): https://gist.github.com/ateucher/4634038875263d10fb4817e5ad3d332f
+5. Push (and setup authorization to push to GitHub)
 
     1. Turn on the credential helper to cache your credentials (so you only need to do this once):
 
