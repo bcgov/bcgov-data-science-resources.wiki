@@ -85,4 +85,6 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
     
         You should NOT be asked for your username and password, instead you should see `Everything up-to-date`.
 
-    5. Rejoice!
+    5. Look at the page on GitHub and rejoice!
+
+6. Once more to practice: Edit the README.md to say what your repository is about, then `add`, `commit`, and `push`
