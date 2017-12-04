@@ -1,0 +1,5 @@
+### A Few Git & GitHub Resources for the **R** User
+
+- [Happy Git and GitHub for the useR](http://happygitwithr.com/)
+- [bcgovr](https://github.com/bcgov/bcgovr): 
+An R package to support development of R-based projects & packages following bcgov open source policies
