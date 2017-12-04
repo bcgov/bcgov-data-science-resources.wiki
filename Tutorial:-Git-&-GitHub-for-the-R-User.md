@@ -30,11 +30,11 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
         ```
         _Note: in the Windows git bash shell, paste with Shift+Insert or right-click -> paste_
     - this creates a new directory with the same name as your repo, and pulls down whatever is in the repository on GitHub (this time just the `README.md` file)
-4. Create an RStudio project in the new director
+5. Create an RStudio project in the new director
     - This adds a `.Rproj` file, and a `.gitignore` file (explain the `.gitignore` file)
     - Commit these as first commit
 
-5. Create a new R file, and build up a short script with 2-3 commits (simple tidyverse dplyr/ggplot2 stuff) - use terminal and RStudio side by side:
+6. Create a new R file, and build up a short script with 2-3 commits (simple tidyverse dplyr/ggplot2 stuff) - use terminal and RStudio side by side:
     ```r
     library(dplyr)
     library(ggplot2)
@@ -58,7 +58,7 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
     # Commit - 'Sometimes a graph is more informative than a table'
     ```
 
-6. Push (and setup authorization to push to GitHub)
+7. Push (and setup authorization to push to GitHub)
 
     1. Turn on the credential helper to cache your credentials (so you only need to do this once):
 
@@ -89,6 +89,13 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
 
     5. Look at the page on GitHub and rejoice!
 
-7. Once more to practice: Edit the `README.md` file to say what your repository is about, then `add`, `commit`, and `push`
+8. Edit the `README.md` file _on GitHub_ to say what your repository is about.
+
+9. Now our local copy of the repo is _behind_ the origin.
+    ```
+    git pull
+    ```
+
+10. Once more to practice - edit `README.md`, then `add`, `commit`, and `push`
 
 ### Example 2: Opening a repo with bcgovr
