@@ -155,7 +155,7 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
 
     OR 
 
-    Select all the boxes in the Environment Git pane. Take this moment to highlight being careful with the `git add -A`   
+    Select all the boxes in the Environment Git pane. Take this moment to highlight being careful with the `git add -A` 
     command; great power great responsibility.
 
 7. **Commit** your files with an informative message like: 
