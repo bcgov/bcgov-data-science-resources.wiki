@@ -1,6 +1,6 @@
-## Intro to Git & GitHub for the R User (Git & GitHub basics, & collaborating with yourself)
+## Intro to Git & GitHub for the R User
 
-This is the outline of a tutorial for R users to learn the basics of using Git and GitHub, using a combination of command-line Git and the Git interface in RStudio
+This is the outline of a tutorial for R users to learn the basics of using Git and GitHub, using a combination of command-line Git and the Git interface in RStudio. Content includes *some Git & GitHub basics for collaborating with yourself*.
 
 ## Prerequisites
 - R and RStudio installed
@@ -10,12 +10,14 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
 - Read the BC Policy Framework [cheatsheet](https://github.com/bcgov/BC-Policy-Framework-For-GitHub/blob/master/BC-Gov-Org-HowTo/Cheatsheet.md)
 - Read [Git and GitHub are not the same thing](https://jahya.net/blog/git-vs-github/)
 
-## Slides 
-- what is git, how is it different from GitHub
+## Discussion 
+- What is Git, and how is it different from GitHub
 - BCGov Github Policy Framework ([cheatsheet](https://github.com/bcgov/BC-Policy-Framework-For-GitHub/blob/master/BC-Gov-Org-HowTo/Cheatsheet.md))
   
 ## Git tutorial
 ### Example 1
+**Getting started with Git and GitHub**
+
 1. Open bash (git shell)
 2. Local configuration: Set up git globally with our username and email address; these are things that will apply to all repos we create, and this information will be stored with every commit we make:
     ```
@@ -100,9 +102,10 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
 
 10. Once more to practice - edit `README.md`, then `add`, `commit`, and `push`
 
-### Example 2: Opening a new repo and populating the folder using the `bcgovr` R package
+### Example 2: 
+**Opening a new repo and populating the folder using the `bcgovr` R package**
 
-1. In GitHub -> create repo called bcgovr_analysis in your personal account. You don't need to initialize a README, a .gitignore file or a licence file&mdash;you are opening an *empty* repo and you will add these files with `bcgovr`
+1. In GitHub -> create a new repo called bcgovr_analysis in your personal account. You don't need to initialize a README, a .gitignore file or a licence file&mdash;you are opening an *empty* repo and you will add these files using `bcgovr`
 
 2. Copy the URL of the repository, you'll need it to set up your local repository in the next step.
                                                                     
@@ -110,17 +113,31 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
                                                                     
 4. Install bcgovr: 
 
+
+    ```
+    library(devtools)
+    install_github("bcgov/bcgovr")
+    ```
+    
+    OR a short-hand approach
+
     ```
     devtools::install_github("bcgov/bcgovr")
     ```
 
-And then run: 
+    And then load `bcgovr` and run: 
+
+    ```
+    library(bcgovr)
+    analysis_skeleton()
+    ```
+
+    OR a short-hand approach
 
 
-    ```bcgovr::analysis_skeleton()```
-
-
-(Pause and explain double colons).
+    ```
+    bcgovr::analysis_skeleton
+    ```
 
 5. Switch over to the terminal tab of RStudio or open a terminal and change directories to the analysis directory you are working on. In the terminal type:
 
@@ -128,7 +145,7 @@ And then run:
      git status
      ``` 
 
-This should mimic what's in the Environment pane in your RStudio window.
+     This should mimic what's in the Environment pane in your RStudio window.
 
 6. **Stage** all the changes by either 
 
@@ -136,7 +153,8 @@ This should mimic what's in the Environment pane in your RStudio window.
     git add -A
     ``` 
 
-or click all the boxes in the Environment pane. Take this moment to highlight being careful with the `git add -A` command; great power great responsibility.
+    OR click all the boxes in the Environment pane. Take this moment to highlight being careful with the `git add -A`   
+    command; great power great responsibility.
 
 7. **Commit** your files with an informative error message like: 
 
