@@ -34,7 +34,7 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
         ```
         _Note: in the Windows git bash command line interface, paste with Shift+Insert or right-click -> paste_
     - this creates a new directory with the same name as your repository, and pulls down whatever is in the repository on GitHub (this time just the `README.md` file)
-5. Create an RStudio project in the new director
+5. Create an RStudio project in the new directory
     - This adds a `.Rproj` file, and a `.gitignore` file (explain the `.gitignore` file)
     - Commit these as first commit
 
@@ -142,7 +142,7 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
 
     OR 
 
-    Select all the boxes in the Environment Git pane. Take this moment to highlight being careful with the `git add -A` 
+    Select all the boxes in the Git tab in the Environment pane. Take this moment to highlight being careful with the `git add -A` 
     command; great power great responsibility.
 
 7. **Commit** your files with an informative message like: 
