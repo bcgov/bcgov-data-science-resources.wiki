@@ -136,7 +136,7 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
 
 
     ```
-    bcgovr::analysis_skeleton
+    bcgovr::analysis_skeleton()
     ```
 
 5. Switch over to the terminal tab of RStudio or open a terminal and change directories to the analysis directory you are working on. In the terminal type:
