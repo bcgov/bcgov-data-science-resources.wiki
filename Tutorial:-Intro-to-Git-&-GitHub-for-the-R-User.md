@@ -1,13 +1,13 @@
 ## Intro to Git & GitHub for the R User
 
-This is the outline of a tutorial for R users to learn the basics of using Git and GitHub, using a combination of command-line Git and the Git interface in RStudio. Content includes *some Git & GitHub basics for collaborating with yourself*.
+This is the outline of a tutorial for R users to learn the basics of using Git and GitHub, using a combination of command-line Git and the Git graphical user interface (GUI) in RStudio. Content includes *some Git & GitHub basics for collaborating with yourself*.
 
 ## Prerequisites
 - R and RStudio installed
 - [Git installed](https://git-scm.com/downloads)
     - *Note:* the new git for Windows (v 2.15.1 or higher) has an installation option for what editor you would like to use - select **Nano**. If you have an older version of git I recommend reinstalling git and choosing **Nano** as your git editor instead of **Vim** (the default) - it will save you much pain.
 - GitHub account, with [Two-Factor Authentication enabled](https://help.github.com/articles/securing-your-account-with-two-factor-authentication-2fa/) and both personal and work email on account (or just work email)
-- Read the BC Policy Framework [cheatsheet](https://github.com/bcgov/BC-Policy-Framework-For-GitHub/blob/master/BC-Gov-Org-HowTo/Cheatsheet.md)
+- Read the B.C. Policy Framework [cheatsheet](https://github.com/bcgov/BC-Policy-Framework-For-GitHub/blob/master/BC-Gov-Org-HowTo/Cheatsheet.md)
 - Read [Git and GitHub are not the same thing](https://jahya.net/blog/git-vs-github/)
 
 ## Discussion 
@@ -18,7 +18,7 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
 ### Example 1
 **Getting started with Git and GitHub**
 
-1. Open a [Command Line Interface](https://en.wikipedia.org/wiki/Shell_(computing)) (often called a Shell or Terminal, git comes with the CLI "bash")
+1. Open a [Command Line Interface (CLI)](https://en.wikipedia.org/wiki/Shell_(computing)) (often called a Shell or Terminal, git for Windows comes with a command line interface called "bash")
 2. Local configuration: Set up git globally with our username and email address; these are things that will apply to all repos we create, and this information will be stored with every commit we make:
     ```
     git config --global user.name 'Firstname Lastname'
@@ -28,17 +28,18 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
 3. GitHub - create repository in personal account (check initialize with a README.md)
 4. Clone the repository we just created (using the command line, then show in RStudio)
     - on the repository page in GitHub, click "clone or download" and copy the url
-    - in the shell:
+    - in the command line:
         ```
         git clone [paste the url here]
         ```
-        _Note: in the Windows git bash shell, paste with Shift+Insert or right-click -> paste_
+        _Note: in the Windows git bash command line interface, paste with Shift+Insert or right-click -> paste_
     - this creates a new directory with the same name as your repository, and pulls down whatever is in the repository on GitHub (this time just the `README.md` file)
 5. Create an RStudio project in the new director
     - This adds a `.Rproj` file, and a `.gitignore` file (explain the `.gitignore` file)
     - Commit these as first commit
 
-6. Create a new R file, and build up a short script with 2-3 commits (simple tidyverse dplyr/ggplot2 stuff) - use terminal and RStudio side by side:
+6. Create a new R file, and build up a short script with 2-3 commits (simple tidyverse dplyr/ggplot2 stuff) - use the command line Terminal and RStudio side by side:
+
     ```r
     library(dplyr)
     library(ggplot2)
