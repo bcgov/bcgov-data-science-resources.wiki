@@ -1,5 +1,5 @@
 ### Tutorials
-- [Wiki Tutorial: Git & GitHub for the R User](https://github.com/bcgov/bcgov-data-science-resources/wiki/Tutorial:-Git-&-GitHub-for-the-R-User) (*under development*)
+- [Wiki Tutorial: Git & GitHub for the R User](https://github.com/bcgov/bcgov-data-science-resources/wiki/Tutorial:-Intro-to-Git-&-GitHub-for-the-R-User) (*under development*)
 
 ### Getting Help
 - Yammer for @ gov.bc.ca
