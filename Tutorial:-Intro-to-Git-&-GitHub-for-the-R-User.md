@@ -1,3 +1,6 @@
+# Intro to Git & GitHub for the R User: 
+## Git & GitHub basics & collaborating with yourself
+
 This is the outline of a tutorial for R users to learn the basics of using Git and GitHub, using a combination of command-line Git and the Git interface in RStudio
 
 ## Prerequisites
