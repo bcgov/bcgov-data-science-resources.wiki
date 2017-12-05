@@ -19,7 +19,7 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
 **Getting started with Git and GitHub**
 
 1. Open a [Command Line Interface (CLI)](https://en.wikipedia.org/wiki/Shell_(computing)) (often called a Shell or Terminal, git for Windows comes with a command line interface called "bash")
-2. Local configuration: Set up git globally with our username and email address; these are things that will apply to all repos we create, and this information will be stored with every commit we make:
+2. Local configuration: Set up git globally with our username and email address; these are things that will apply to all repositories we create, and this information will be stored with every commit we make:
     ```
     git config --global user.name 'Firstname Lastname'
     git config --global user.email 'firstname.lastname@gov.bc.ca'
