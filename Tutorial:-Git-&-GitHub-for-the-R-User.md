@@ -103,6 +103,15 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
 bcgovr
 2. Copy the URL of the repository, you'll need it to set up your local repository in the next step.
                                                                     
-3. Clone the repo. Allow attendees option of cloning via command line or via RStudio GUI. Whichever approach but at the end of this step you should have RStudio open with the working directory in the locally cloned repo you just made. 
+3. Clone the repo via RStudio GUI. At the end of this step you should have RStudio open with the working directory in the locally cloned repo you just made. 
                                                                     
-4. Install bcgovr: `devtools::install_github("bcgov/bcgovr")` 
+4. Install bcgovr: `devtools::install_github("bcgov/bcgovr")` and then run `bcgovr::analysis_skeleton`. (Pause and explain double colons).
+
+5. Switch over to the terminal tab of RStudio or open a terminal and change directories to the analysis directory you are working on. In the terminal type `git status`. This should mimic what's in the Environment pane in your RStudio window.
+
+6. **Stage** all the changes by either `git add -A` (take this moment to highlight being careful with this command; great power great responsibility) or click all the boxes in the Environment pane.
+
+7. **Commit** your files with an informative error message like: `git commit -m "First commit of README file"`
+
+8. **Push** your files to github. Go from local to remote repository: `git push origin master`
+
