@@ -25,15 +25,15 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
     git config --global user.email 'firstname.lastname@gov.bc.ca'
     ```
 
-3. GitHub - create repo in personal account (check initialize with a README.md)
-4. Clone the repo we just created (using the command line, then show in RStudio)
-    - on the repo page in GitHub, click "clone or download" and copy the url
+3. GitHub - create repository in personal account (check initialize with a README.md)
+4. Clone the repository we just created (using the command line, then show in RStudio)
+    - on the repository page in GitHub, click "clone or download" and copy the url
     - in the shell:
         ```
         git clone [paste the url here]
         ```
         _Note: in the Windows git bash shell, paste with Shift+Insert or right-click -> paste_
-    - this creates a new directory with the same name as your repo, and pulls down whatever is in the repository on GitHub (this time just the `README.md` file)
+    - this creates a new directory with the same name as your repository, and pulls down whatever is in the repository on GitHub (this time just the `README.md` file)
 5. Create an RStudio project in the new director
     - This adds a `.Rproj` file, and a `.gitignore` file (explain the `.gitignore` file)
     - Commit these as first commit
@@ -95,7 +95,7 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
 
 8. Edit the `README.md` file _on GitHub_ to say what your repository is about.
 
-9. Now our local copy of the repo is _behind_ the origin, so we need to update our local clone:
+9. Now our local copy of the repository is _behind_ the origin, so we need to update our local clone:
     ```
     git pull
     ```
@@ -103,13 +103,13 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
 10. Once more to practice - edit `README.md`, then `add`, `commit`, and `push`
 
 ### Example 2: 
-**Opening a new repo and populating the folder using the `bcgovr` R package**
+**Opening a new repository and populating the folder using the `bcgovr` R package**
 
-1. In GitHub -> create a new repo called bcgovr_analysis in your personal account. You don't need to initialize a README, a .gitignore file or a licence file&mdash;you are opening an *empty* repo and you will add these files using `bcgovr`
+1. In GitHub -> create a new repository called bcgovr_analysis in your personal account. You don't need to initialize a README, a .gitignore file or a licence file&mdash;you are opening an *empty* repository and you will add these files using `bcgovr`
 
 2. Copy the URL of the repository, you'll need it to set up your local repository in the next step.
                                                                     
-3. Clone the repo via RStudio GUI. At the end of this step you should have RStudio open with the working directory in the locally cloned repo you just made. 
+3. Clone the repository via RStudio GUI. At the end of this step you should have RStudio open with the working directory in the locally cloned repository you just made. 
                                                                     
 4. Install bcgovr: 
 
@@ -168,5 +168,5 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
     git push origin master
     ```
 
-9. Delete this repo. 
+9. Delete this repository. 
 
