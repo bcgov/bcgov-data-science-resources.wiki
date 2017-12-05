@@ -38,7 +38,7 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
     - This adds a `.Rproj` file, and a `.gitignore` file (explain the `.gitignore` file)
     - Commit these as first commit
 
-6. Create a new R file, and build up a short script with 2-3 commits (simple tidyverse dplyr/ggplot2 stuff) - use the command line Terminal and RStudio side by side:
+6. Create a new R file, and build up a short script with 2-3 commits (simple tidyverse dplyr/ggplot2 stuff) - use the Terminal and RStudio GUI side by side:
 
     ```r
     library(dplyr)
@@ -104,7 +104,7 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
 10. Once more to practice - edit `README.md`, then `add`, `commit`, and `push`
 
 ### Example 2: 
-**Opening a new repository and populating the folder using the `bcgovr` R package**
+**Opening a new repository and populating the folder with the required fiels (e.g. licence, README) using the `bcgovr` R package**
 
 1. In GitHub -> create a new repository called bcgovr_analysis in your personal account. You don't need to initialize a README, a .gitignore file or a licence file&mdash;you are opening an *empty* repository and you will add these files using `bcgovr`
 
@@ -114,12 +114,10 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
                                                                     
 4. Install bcgovr: 
 
-
     ```
     library(devtools)
     install_github("bcgov/bcgovr")
     ```
-    
 
     And then load `bcgovr` and run: 
 
@@ -128,14 +126,13 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
     analysis_skeleton()
     ```
 
-
-5. Switch over to the terminal tab of RStudio or open a terminal and change directories to the analysis directory you are working on. In the terminal type:
+5. Switch over to the Terminal tab of RStudio or open a your command line tool (Terminal or bash) and change directories to the analysis directory you are working on. In the terminal type:
 
      ```
      git status
      ``` 
 
-     This should mimic what's in the Environment pane in your RStudio window.
+     This should mimic what's in the Git tab in the Environment pane in your RStudio window.
 
 6. **Stage** all the changes by either 
 
