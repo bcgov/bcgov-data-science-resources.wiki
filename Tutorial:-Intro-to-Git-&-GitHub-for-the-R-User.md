@@ -119,11 +119,6 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
     install_github("bcgov/bcgovr")
     ```
     
-    OR a short-hand approach
-
-    ```
-    devtools::install_github("bcgov/bcgovr")
-    ```
 
     And then load `bcgovr` and run: 
 
@@ -132,12 +127,6 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
     analysis_skeleton()
     ```
 
-    OR a short-hand approach
-
-
-    ```
-    bcgovr::analysis_skeleton()
-    ```
 
 5. Switch over to the terminal tab of RStudio or open a terminal and change directories to the analysis directory you are working on. In the terminal type:
 
