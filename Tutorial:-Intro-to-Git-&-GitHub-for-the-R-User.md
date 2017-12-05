@@ -109,7 +109,7 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
 
 2. Copy the URL of the repository, you'll need it to set up your local repository in the next step.
                                                                     
-3. Clone the repository via RStudio GUI. At the end of this step you should have RStudio open with the working directory in the locally cloned repository you just made. 
+3. Clone the repository via RStudio GUI. At the end of this step you should have RStudio open with the working directory in the locally cloned&mdash;and empty&mdash;repository you just made. 
                                                                     
 4. Install bcgovr: 
 
@@ -153,10 +153,12 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
     git add -A
     ``` 
 
-    OR click all the boxes in the Environment pane. Take this moment to highlight being careful with the `git add -A`   
+    OR 
+
+    Select all the boxes in the Environment Git pane. Take this moment to highlight being careful with the `git add -A`   
     command; great power great responsibility.
 
-7. **Commit** your files with an informative error message like: 
+7. **Commit** your files with an informative message like: 
 
     ```
     git commit -m "First commit of README file"
