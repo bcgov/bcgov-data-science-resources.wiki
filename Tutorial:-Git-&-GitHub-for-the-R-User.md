@@ -105,13 +105,47 @@ bcgovr
                                                                     
 3. Clone the repo via RStudio GUI. At the end of this step you should have RStudio open with the working directory in the locally cloned repo you just made. 
                                                                     
-4. Install bcgovr: `devtools::install_github("bcgov/bcgovr")` and then run `bcgovr::analysis_skeleton`. (Pause and explain double colons).
+4. Install bcgovr: 
 
-5. Switch over to the terminal tab of RStudio or open a terminal and change directories to the analysis directory you are working on. In the terminal type `git status`. This should mimic what's in the Environment pane in your RStudio window.
+    ```
+    devtools::install_github("bcgov/bcgovr")
+    ```
 
-6. **Stage** all the changes by either `git add -A` (take this moment to highlight being careful with this command; great power great responsibility) or click all the boxes in the Environment pane.
+And then run: 
 
-7. **Commit** your files with an informative error message like: `git commit -m "First commit of README file"`
 
-8. **Push** your files to github. Go from local to remote repository: `git push origin master`
+    ```bcgovr::analysis_skeleton()```
+
+
+(Pause and explain double colons).
+
+5. Switch over to the terminal tab of RStudio or open a terminal and change directories to the analysis directory you are working on. In the terminal type:
+
+     ```
+     git status
+     ``` 
+
+This should mimic what's in the Environment pane in your RStudio window.
+
+6. **Stage** all the changes by either 
+
+    ```
+    git add -A
+    ``` 
+
+or click all the boxes in the Environment pane. Take this moment to highlight being careful with the `git add -A` command; great power great responsibility.
+
+7. **Commit** your files with an informative error message like: 
+
+    ```
+    git commit -m "First commit of README file"
+    ```
+
+8. **Push** your files to github. Go from local to remote repository: 
+
+    ```
+    git push origin master
+    ```
+
+9. Delete this repo. 
 
