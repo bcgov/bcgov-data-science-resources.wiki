@@ -100,9 +100,10 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
 
 10. Once more to practice - edit `README.md`, then `add`, `commit`, and `push`
 
-### Example 2: Opening a repo with bcgovr
-1. GitHub - create repo called bcgovr_analysis in personal account (don't initializing a README, a .gitignore file or a license)
-bcgovr
+### Example 2: Opening a new repo and populating the folder using the `bcgovr` R package
+
+1. In GitHub -> create repo called bcgovr_analysis in your personal account. You don't need to initialize a README, a .gitignore file or a licence file&mdash;you are opening an *empty* repo and you will add these files with `bcgovr`
+
 2. Copy the URL of the repository, you'll need it to set up your local repository in the next step.
                                                                     
 3. Clone the repo via RStudio GUI. At the end of this step you should have RStudio open with the working directory in the locally cloned repo you just made. 
