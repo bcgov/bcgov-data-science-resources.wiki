@@ -1,4 +1,4 @@
-### Using View() is very slow - RStudio v1.1.336 on Windows 7 in an Enterprise Environment
+### Using View() or RStudio v1.1.336 in general is very slow in an Enterprise Environment
 
 In RStudio `View(iris)` is very slow - it locks up RStudio for ~5-10s or more.
 
