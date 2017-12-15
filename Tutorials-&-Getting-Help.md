@@ -11,3 +11,6 @@ It is best practice to include a [reproducible example](http://reprex.tidyverse.
 ### Cheatsheets
 - [GitHub Git cheatsheet](https://education.github.com/git-cheat-sheet-education.pdf)
 - [RStudio cheatsheets](https://www.rstudio.com/resources/cheatsheets/)
+
+### Course materials
+- Dr. Charlotte Wickham: ["Introduction to R" course materials](https://github.com/cwickham/r_intro_bc_stats) for BC Stats, December 12 - 14, 2017.
