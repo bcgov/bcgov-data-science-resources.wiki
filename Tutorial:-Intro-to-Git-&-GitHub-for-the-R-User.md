@@ -63,36 +63,16 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
     # Commit - 'Sometimes a graph is more informative than a table'
     ```
 
-7. Push (and setup authorization to push to GitHub)
+7. Push and setup authorization to push to GitHub
 
-    1. Turn on the credential helper to cache your credentials (so you only need to do this once):
-
-        a. Windows ([more detailed instructions here](https://help.github.com/articles/caching-your-github-password-in-git/#platform-windows)):
-        ```
-        git config --global credential.helper wincred
-        ```
-       
-        b. Mac ([more detailed instructions here](https://help.github.com/articles/caching-your-github-password-in-git/#platform-mac)): 
-        ```
-        git config --global credential.helper osxkeychain
-        ```
-
-    2. [Set up a personal access token](https://help.github.com/articles/creating-an-access-token-for-command-line-use) for accessing GitHub repositories - I recommend giving it `gist`, `repo`, and `user` scope. *Make sure you copy the token now as you won't be able to later*
-    3. Add, commit, and push your changes:
+    1. Add, commit, and push your changes:
         ```
         git push -u origin master
         ```
 
-        At this point you'll be asked for your username and password. Enter your username, then in the password prompt *paste your Personal Access Token you created in step 2*. (_Note: in the Windows git bash shell, paste with Shift+Insert or right-click -> paste_)
+        At this point you'll be asked for your username and password. Enter your GitHub username and password
 
-    4. Now push AGAIN.
-        ```
-        git push
-        ```
-    
-        You should NOT be asked for your username and password, instead you should see `Everything up-to-date`.
-
-    5. Look at the page on GitHub and rejoice!
+    2. Look at the page on GitHub and rejoice!
 
 8. Edit the `README.md` file _on GitHub_ to say what your repository is about.
 
