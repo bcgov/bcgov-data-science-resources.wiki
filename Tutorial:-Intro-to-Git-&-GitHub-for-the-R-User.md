@@ -70,7 +70,7 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
         git push -u origin master
         ```
 
-        At this point you'll be asked for your username and password. Enter your GitHub username and password
+        At this point you'll be asked for your username and password. Enter your GitHub username and password (you should only have to do this the first time).
 
     2. Look at the page on GitHub and rejoice!
 
@@ -84,7 +84,7 @@ This is the outline of a tutorial for R users to learn the basics of using Git a
 10. Once more to practice - edit `README.md`, then `add`, `commit`, and `push`
 
 ### Example 2: 
-**Opening a new repository and populating the folder with the required fiels (e.g. licence, README) using the `bcgovr` R package**
+**Opening a new repository and populating the folder with the required fields (e.g. licence, README) using the `bcgovr` R package**
 
 1. In GitHub -> create a new repository called bcgovr_analysis in your personal account. You don't need to initialize a README, a .gitignore file or a licence file&mdash;you are opening an *empty* repository and you will add these files using `bcgovr`
 
