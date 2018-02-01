@@ -13,11 +13,6 @@ This wiki is the home of resources for getting started with (programmatic) data 
 - [Getting Started with Git & GitHub](https://github.com/bcgov/bcgov-data-science-resources/wiki/Getting-Started-with-Git-&-GitHub)
 - [Git & GitHub for **R** Users](https://github.com/bcgov/bcgov-data-science-resources/wiki/Git-&-GitHub-for-R-Users)
 
-### Package development
-- [Getting started with package development](https://github.com/bcgov/bcgov-data-science-resources/wiki/package_development)
-- [R packages - Hadley Wickham](http://r-pkgs.had.co.nz/)
-
-
 ### Getting Help & Troubleshooting
 - [Tutorials & Getting Help](https://github.com/bcgov/bcgov-data-science-resources/wiki/tutorials-&-getting-help)
 - [Using View() is very slow - RStudio v1.1.336](https://github.com/bcgov/bcgov-data-science-resources/wiki/RStudio:-Using-View()-is-very-slow)
