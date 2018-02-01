@@ -7,3 +7,4 @@ Some resources for getting started with developing an R Package:
 - [Writing an R Package from Scratch](https://hilaryparker.com/2014/04/29/writing-an-r-package-from-scratch/) by Hilary Parker (blog post)
 - [R Package Development Tutorial](http://www.mjdenny.com/R_Package_Pictorial.html) by Matt Denny (blog post)
 - [How to develop good R packages (for open science)](http://www.masalmon.eu/2017/12/11/goodrpackages/) by Maëlle Salmon (blog post)
+- [Myfanwy Johnston on Unit Testing](http://d-rug.github.io/blog/2017/Myfanwy-Johnston-on-Unit-Testing) by Myfanwy Johnston (blog post)
