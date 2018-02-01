@@ -13,8 +13,9 @@ This wiki is the home of resources for getting started with (programmatic) data 
 - [Getting Started with Git & GitHub](https://github.com/bcgov/bcgov-data-science-resources/wiki/Getting-Started-with-Git-&-GitHub)
 - [Git & GitHub for **R** Users](https://github.com/bcgov/bcgov-data-science-resources/wiki/Git-&-GitHub-for-R-Users)
 
-### Package creation
-- [Unit testing](http://d-rug.github.io/blog/2017/Myfanwy-Johnston-on-Unit-Testing)
+### Package development
+- [Getting started with package development]
+- [R packages - Hadley Wickham](http://r-pkgs.had.co.nz/)
 
 
 ### Getting Help & Troubleshooting
