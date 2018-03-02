@@ -9,6 +9,9 @@ This wiki is the home of resources for getting started with (programmatic) data 
 - [Getting Started with R & RStudio](https://github.com/bcgov/bcgov-data-science-resources/wiki/Getting-Started-with-R-&-RStudio)
  - [Resources for Developing an R Package](https://github.com/bcgov/bcgov-data-science-resources/wiki/Resources-for-Developing-an-R-Package)
 
+### Python
+ - [Getting Started with Python](https://github.com/bcgov/bcgov-data-science-resources/wiki/Getting-Started-with-Python)
+
 ### Git & GitHub
 - [Getting Started with Git & GitHub](https://github.com/bcgov/bcgov-data-science-resources/wiki/Getting-Started-with-Git-&-GitHub)
 - [Git & GitHub for **R** Users](https://github.com/bcgov/bcgov-data-science-resources/wiki/Git-&-GitHub-for-R-Users)
