@@ -35,11 +35,12 @@ install from the Software Centre, skip steps 1 and 2. If you have your superviso
     .libPaths()
     ```
     
-    The output should look something like this:
+    The output should look something like this<sup>1</sup>:
     
     ```
     [1] "C:/Users/[your_username]/R/win-library/[R-version]/"     "C:/Program Files/R/[R-version]/library"
     ```
+    
 
 6. It's a good idea to test installing some packages. Try:
 
@@ -67,3 +68,11 @@ install from the Software Centre, skip steps 1 and 2. If you have your superviso
 
 * **Use Git & GitHub for version control:** See the [B.C. Policy Framework for GitHub](https://github.com/bcgov/BC-Policy-Framework-For-GitHub) for how to get started using GitHub in the B.C. Government. [Happy Git with R](http://happygitwithr.com/) is an excellent resource for best practices using Git & GitHub with R & RStudio.
 
+## Footnotes
+<sup>1</sup>If it doesn't, then it is a good idea to check your `.Renviron` file to see if an `R_LIBS` variable is not overriding the value set in step 3. If you see something like:
+
+    ```r
+    R_LIBS = something that is not "C:/Users/[your_username]/R/win-library/[R-version]/"
+    ```
+
+try commenting out that value, restarting R and running step 6.
