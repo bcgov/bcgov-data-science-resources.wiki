@@ -23,6 +23,6 @@ This wiki is the home of resources for getting started with (programmatic) data 
 ## Quick Links
 - The [B.C. Policy Framework For GitHub](https://github.com/bcgov/BC-Policy-Framework-For-GitHub) and the quick reference ["cheatsheet"](https://github.com/bcgov/BC-Policy-Framework-For-GitHub/blob/master/BC-Gov-Org-HowTo/Cheatsheet.md)
 - [bcgovr](https://github.com/bcgov/bcgovr): 
-An R package to support development of R-based projects & packages following bcgov open source policies
+An R package to automate set up and sharing of R projects in bcgov GitHub following bcgov guidelines
 <br />
 
