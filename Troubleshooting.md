@@ -1,0 +1,1 @@
+RStudio: Using View() is very slow
