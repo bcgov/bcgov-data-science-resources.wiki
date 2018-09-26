@@ -8,7 +8,6 @@ This wiki is the home of resources for getting started with (programmatic) data 
 - [Installing R & RStudio on a BCGov Computer](https://github.com/bcgov/bcgov-data-science-resources/wiki/Installing-R-&-RStudio)
 - [Getting Started with R & RStudio](https://github.com/bcgov/bcgov-data-science-resources/wiki/Getting-Started-with-R-&-RStudio)
  - [Resources for Developing an R Package](https://github.com/bcgov/bcgov-data-science-resources/wiki/Resources-for-Developing-an-R-Package)
-- [bcgov useR day]()
 
 ### Python
  - [Getting Started with Python](https://github.com/bcgov/bcgov-data-science-resources/wiki/Getting-Started-with-Python)
