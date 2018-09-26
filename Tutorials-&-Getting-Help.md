@@ -13,5 +13,7 @@ It is best practice to include a [reproducible example](http://reprex.tidyverse.
 - [RStudio cheatsheets](https://www.rstudio.com/resources/cheatsheets/)
 
 ### Course Materials
-- [bcgov useR day (Victoria, October 11<sup>th</sup> 2018)](https://github.com/bcgov/bcgov-data-science-resources/wiki/bcgov-useR-day-(Victoria))
 - Dr. Charlotte Wickham: ["Introduction to R" course materials](https://github.com/cwickham/r_intro_bc_stats) for BC Stats, December 12 - 14, 2017.
+
+### useR day
+- [bcgov useR day (Victoria, October 11<sup>th</sup> 2018)](https://github.com/bcgov/bcgov-data-science-resources/wiki/bcgov-useR-day-(Victoria))
