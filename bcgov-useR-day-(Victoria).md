@@ -52,7 +52,7 @@ Spend a couple of hours in a room with other bcgov use[R](https://www.r-project.
 
 ------
 _**For Participants:**_
-Event capacity is limited, so please **RSVP** to stephanie.hazlitt@gov.bc.ca
+Event capacity is limited, so please **RSVP** to stephanie.hazlitt [at] gov.bc.ca
 
 Please include a few words describing what you are most comfortable doing with R _and/or_ what you would like to learn to do in R&mdash;we will use this to help pair participants during the afternoon help-a-thon session.
 
