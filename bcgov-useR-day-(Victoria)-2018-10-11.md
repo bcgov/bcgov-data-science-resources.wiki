@@ -62,6 +62,6 @@ _**For Speakers:**_
  2. _Please, please, please keep to the allotted time_ 🙏
  3. _Content should focus on highlighting the use of R more than subject matter results_
 
-
+In the interest of ensuring a safe environment for all,  all attendees, speakers and organisers of the bcgov useR day (Victoria 2018-10-11) must agree to follow the [bcgov standards of conduct](https://www2.gov.bc.ca/gov/content/careers-myhr/about-the-bc-public-service/ethics-standards-of-conduct/standards-of-conduct) and the day’s [code of conduct](https://www.contributor-covenant.org/version/1/4/code-of-conduct).
 
 
