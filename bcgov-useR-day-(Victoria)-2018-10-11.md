@@ -20,7 +20,7 @@ Continuous Service Improvement (CSI) Lab
 **10:15am Talks I**
 
 - R from Start-to-Finish: A Case Study Using the Voter List Quality Measurement (*Julie Hawkins*)
-- Reproducible Spatial Analysis with bcmaps (*Andy Teucher*)
+- Reproducible Spatial Analysis with sf and bcmaps (*Andy Teucher*)
 - Student Outcomes Dashboard (*Nasim Taba*)
 
 **11am Nutrition Break & Networking**
