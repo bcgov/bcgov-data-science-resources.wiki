@@ -64,4 +64,4 @@ _**For Speakers:**_
 
 In the interest of ensuring a safe environment for all,  all attendees, speakers and organisers of the bcgov useR day (Victoria 2018-10-11) must agree to follow the [bcgov standards of conduct](https://www2.gov.bc.ca/gov/content/careers-myhr/about-the-bc-public-service/ethics-standards-of-conduct/standards-of-conduct) and the day’s [code of conduct](https://www.contributor-covenant.org/version/1/4/code-of-conduct).
 
-
+_**Presentation Materials:**_ You can find some of the presentations (slides and/or code) in the [bcgov-useR repository](https://github.com/bcgov/bcgov-useR).
