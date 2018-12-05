@@ -1,4 +1,4 @@
-### Instructions for Installing R & RStudio on a Windows 7 or Windows 10 B.C. Government Computer
+### Instructions for Installing R & RStudio on a Windows 7 and 10 B.C. Government Computer
 
 \*Note that the B.C. Software Centre has **R** and **RStudio** packaged for installation. If you
 install from the Software Centre, skip steps 1 and 2. If you have your supervisor's approval 
