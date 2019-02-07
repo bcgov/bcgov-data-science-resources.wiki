@@ -26,8 +26,9 @@ There are a lot of reasons for choosing Python. Some reasons include:
 
 A great place to start is this list of resources compiled at [Python.org](https://wiki.python.org/moin/BeginnersGuide/Programmers)
 
-The two resources that I have found the most useful for getting started are:
+A few on-line resources for getting started are:
 - [Python.org Tutorial](https://docs.python.org/3/tutorial/)
 - [Codecademy Python Course](https://www.codecademy.com/catalog/language/python)
+- [Brandon Rhode's PyCon Pandas Tutorial](https://github.com/brandon-rhodes/pycon-pandas-tutorial)
 
-I also highly recommend creating a [Stack Overflow account](https://stackoverflow.com/) if you haven't already done so.  When you get stuck I guarantee someone else has already experienced either your specific problem or something similar and has documented it there.  After creating your account you can also subscribe to the 'Python' tag, allowing you to answer questions other people have.
+Creating a [Stack Overflow account](https://stackoverflow.com/) can be useful.  When you get stuck it is very likely someone else has already experienced either your specific problem or something similar and has documented it there.  After creating your account you can also subscribe to the 'Python' tag, allowing you to answer questions other people have.
