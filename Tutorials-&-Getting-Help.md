@@ -15,5 +15,6 @@ It is best practice to include a [reproducible example](http://reprex.tidyverse.
 ### Course Materials
 - Dr. Charlotte Wickham: ["Introduction to R" course materials](https://github.com/cwickham/r_intro_bc_stats) for BC Stats, December 12 - 14, 2017.
 
-### useR day
-- [bcgov useR day (Victoria) 2018-10-11](https://github.com/bcgov/bcgov-data-science-resources/wiki/bcgov-useR-day-(Victoria)-2018-10-11)
+### bcgov Data Science Events
+- [bcgov useR days](https://github.com/bcgov/bcgov-useR)
+- [bcgov Data Science CoP events](https://github.com/bcgov/bcgov-data-science-cop)
