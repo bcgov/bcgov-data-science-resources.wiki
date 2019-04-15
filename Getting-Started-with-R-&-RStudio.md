@@ -9,5 +9,5 @@
 ### A Few Resources for Getting Started
 - [R for Data Science](http://r4ds.had.co.nz/) (*Garret Grolemund & Hadley Wickham*)
 - [RStudio Online learning](https://www.rstudio.com/online-learning/)
-- Online Courses (e.g. [Coursera](https://www.coursera.org/courses?languages=en&query=R) and [DataCamp](https://www.datacamp.com/))
+- Online Courses (e.g. [Coursera](https://www.coursera.org/courses?languages=en&query=R), [Dataquest](https://www.dataquest.io/), or [Lynda.com](https://www.lynda.com/))
 
