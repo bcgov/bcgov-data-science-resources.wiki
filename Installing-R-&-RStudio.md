@@ -71,8 +71,8 @@ install from the Software Centre, skip steps 1 and 2. If you have your superviso
 ## Footnotes
 <sup>1</sup>If it doesn't, then it is a good idea to check your `.Renviron` file to see if an `R_LIBS` variable is not overriding the value set in step 3. If you see something like:
 
-    ```
+    
     R_LIBS = something that is not "C:/Users/[your_username]/R/win-library/[R-version]/"
-    ```
+    
 
 try commenting out that value, restarting R and running step 6.
