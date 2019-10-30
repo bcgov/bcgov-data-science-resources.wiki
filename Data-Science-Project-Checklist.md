@@ -29,7 +29,6 @@ Here is a draft checklist of considerations that may help data scientists or dat
 
 - Have you removed any transitory documents from the project?
 - Has your code been backed up to a remote location? Options here may include bcgov GitHub (assuming appropriate permissions are in place) or a local area network (LAN) or other location?
-- Is the project appropriately documented on the LAN?
 
 ## Partners
 
