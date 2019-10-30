@@ -9,7 +9,7 @@ Here is a draft 15-point checklist of considerations that may help data scientis
 
 - Have you adequately cleaned and quality assured your data?
 - Has your code and any models used been peer reviewed?
-- Have your results addressed the pre-defined research questions?
+- Have your related your results to pre-defined research questions?
 
 
 ## Reproducibility
@@ -24,6 +24,7 @@ Here is a draft 15-point checklist of considerations that may help data scientis
 - Did you generate a README and documentation in clear, plain language?
 - Is code appropriately commented with an emphasis on why coding decisions were made rather than how?
 - Are functions and utilities thoroughly documented with examples provided?
+- Is your code LICENSED and copyright assigned appropriately?
 
 ## Document Management
 
