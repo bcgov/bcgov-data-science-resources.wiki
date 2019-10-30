@@ -7,9 +7,10 @@ Here is a draft 15-point checklist of considerations that may help data scientis
 
 ## Scientific
 
-- Have your results addressed the pre-defined research questions?
-- Has your code and any models used been peer reviewed?
 - Have you adequately cleaned and quality assured your data?
+- Has your code and any models used been peer reviewed?
+- Have your results addressed the pre-defined research questions?
+
 
 ## Reproducibility
 
@@ -20,17 +21,17 @@ Here is a draft 15-point checklist of considerations that may help data scientis
 
 ## Documentation
 
-- Did you generate a README in clear plain language documentation?
+- Did you generate a README and documentation in clear, plain language?
 - Is code appropriately commented with an emphasis on why coding decisions were made rather than how?
-- Have functions and utilities thoroughly been documented with examples provided?
+- Are functions and utilities thoroughly documented with examples provided?
 
 ## Document Management
 
 - Have you removed any transitory documents from the project?
-- Has your code been backed up to a remote location? Options here may include GitHub (assuming appropriate permissions are in place) or a local area network (LAN)?
+- Has your code been backed up to a remote location? Options here may include bcgov GitHub (assuming appropriate permissions are in place) or a local area network (LAN) or other location?
 - Is the project appropriately documented on the LAN?
 
 ## Partners
 
-- Have project partners reviewed and signed off on results?
-- Have the project partners provided email confirmation that the project in finished?
+- Have project partners reviewed and signed off on outputs?
+- Have the project partners provided confirmation that the project is complete?
