@@ -1,15 +1,14 @@
-# Are We Done Yet? A Ten Point Checklist for Data Science Projects
+# Are We Done Yet? A Checklist for Data Science Projects
 
 Data Science is the process of extracting value from data through reproducible and auditable processes ([thank you UBC's Master of Data Science program for the well articulated definition](https://ubc-mds.github.io/vision/)).
 
-Here is a draft 15-point checklist of considerations that may help data scientists or data science teams gauge if a project is reproducible, auditable and communicable to a broad range of stakeholders. 
+Here is a draft checklist of considerations that may help data scientists or data science teams gauge if a project is reproducible, auditable and communicable to a broad range of stakeholders. 
 
 
 ## Scientific
 
 - Have you adequately cleaned and quality assured your data?
 - Has your code and any models used been peer reviewed?
-- Have your related your results to pre-defined research questions?
 
 
 ## Reproducibility
@@ -24,7 +23,7 @@ Here is a draft 15-point checklist of considerations that may help data scientis
 - Did you generate a README and documentation in clear, plain language?
 - Is code appropriately commented with an emphasis on why coding decisions were made rather than how?
 - Are functions and utilities thoroughly documented with examples provided?
-- Is your code LICENSED and copyright assigned appropriately?
+- Has attribution and licence details been provided for data sources
 
 ## Document Management
 
