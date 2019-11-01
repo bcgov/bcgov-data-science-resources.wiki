@@ -8,7 +8,8 @@ Here is a draft checklist of considerations that may help data scientists or dat
 ## Scientific
 
 - Have you adequately cleaned and quality assured your data?
-- Has your code and any models used been peer reviewed?
+- Has your code and any models used been peer-reviewed?
+- Have you related your results back to your pre-defined research questions?
 
 
 ## Reproducibility
