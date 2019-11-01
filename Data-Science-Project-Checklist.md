@@ -16,6 +16,7 @@ Here is a draft checklist of considerations that may help data scientists or dat
 - Have you used git or some other version control system?
 - Is the file structure in your project directory organized in a logical and easy to follow manner?
 - Can your project be run using only a few lines of code without manual tweaking of file paths?
+- Have other people successfully been able to run your code?
 - Are the versions of the datasets used for this project appropriate defined and documented?
 
 ## Documentation
