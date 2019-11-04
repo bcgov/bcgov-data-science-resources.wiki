@@ -18,14 +18,14 @@ Here is a draft checklist of considerations that may help data scientists or dat
 - Is the file structure in your project directory organized in a logical and easy to follow manner?
 - Can your project be run using only a few lines of code without manual tweaking of file paths?
 - Have other people successfully been able to run your code?
-- Are the versions of the datasets used for this project appropriate defined and documented?
+- Are the versions of the datasets used for the project defined and documented?
 
 ## Documentation
 
 - Did you generate a README and documentation in clear, plain language?
 - Is code appropriately commented with an emphasis on why coding decisions were made rather than how?
 - Are functions and utilities thoroughly documented with examples provided?
-- Has attribution and licence details been provided for data sources
+- Has attribution and licence details been provided for raw data sources
 
 ## Document Management
 
