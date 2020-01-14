@@ -24,7 +24,7 @@ Here is a draft checklist of considerations that may help data scientists or dat
 
 - Did you generate a README and documentation in clear, plain language?
 - Is code appropriately commented with an emphasis on why coding decisions were made rather than how?
-- Are functions and utilities thoroughly documented with examples provided?
+- Are functions and utilities thoroughly documented with examples and unit tests provided?
 - Has attribution and licence details been provided for raw data sources
 
 ## Document Management
