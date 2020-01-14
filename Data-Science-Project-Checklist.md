@@ -19,6 +19,7 @@ Here is a draft checklist of considerations that may help data scientists or dat
 - Can your project be run using only a few lines of code without manual tweaking of file paths?
 - Have other people successfully been able to run your code?
 - Are the versions of the datasets used for the project defined and documented?
+- Are the versions of tools (i.e. software, packages and modules) used for the project defined and documented?
 
 ## Documentation
 
