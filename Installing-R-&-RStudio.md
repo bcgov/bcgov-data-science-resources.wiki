@@ -19,7 +19,9 @@ install from the Software Centre, skip steps 1 and 2. If you have your superviso
    for the installation options.
    
 3.  Open command prompt (Open Start Menu then type `cmd` and press [Enter]).
-    Make sure your command prompt is on the ```C:>``` then type the following line into the command prompt window exactly as shown:
+    Note: Make sure your command prompt shows the ```C:>``` directory. If it shows any other letter (ie H:) type ``` C: ``` to change to the correct directory. 
+
+Now type the following line into the command prompt window exactly as shown:
 
     ```
     setx HOME "%USERPROFILE%"
@@ -27,7 +29,7 @@ install from the Software Centre, skip steps 1 and 2. If you have your superviso
     
     Press [Enter], you should see **SUCCESS: Specified value was saved**.
     Quit command prompt by typing `exit` then pressing [Enter].
-    If your command prompt opens in another directory use type ``` C: ``` into the console before setting home
+    
 
 5. Open **RStudio** and test installing and loading a couple of 
    packages by typing (or copying and pasting) the following at the command prompt (`>`):
