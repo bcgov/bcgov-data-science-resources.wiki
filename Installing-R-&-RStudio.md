@@ -23,9 +23,9 @@ install from the Software Centre, skip steps 1 and 2. If you have your superviso
 
 Now type the following line into the command prompt window exactly as shown:
 
-    ```
-    setx HOME "%USERPROFILE%"
-    ```
+```
+setx HOME "%USERPROFILE%"
+```
     
     Press [Enter], you should see **SUCCESS: Specified value was saved**.
     Quit command prompt by typing `exit` then pressing [Enter].
