@@ -17,10 +17,6 @@ This wiki is the home of resources for getting started with (programmatic) data 
 - [Getting Started with Git & GitHub](https://github.com/bcgov/bcgov-data-science-resources/wiki/Getting-Started-with-Git-&-GitHub)
 - [Git & GitHub for **R** Users](https://github.com/bcgov/bcgov-data-science-resources/wiki/Git-&-GitHub-for-R-Users)
 
-### UBC Master of Data Science Installation Guides:
-- macOS: https://ubc-mds.github.io/resources_pages/install_ds_stack_mac/
-- Windows: https://ubc-mds.github.io/resources_pages/install_ds_stack_windows/
-
 ### Learning Resources
 - [Tutorials & Getting Help](https://github.com/bcgov/bcgov-data-science-resources/wiki/tutorials-&-getting-help)
 - [Troubleshooting](https://github.com/bcgov/bcgov-data-science-resources/wiki/Troubleshooting)
