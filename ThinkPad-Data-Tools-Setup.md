@@ -17,9 +17,7 @@
 
 ## Install a text editor you can use
 
-- Sublime is what I chose: https://www.sublimetext.com/3
-- Atom is also great: https://atom.io/
-- Emacs too: https://www.gnu.org/software/emacs/
+- VSCode is great: https://code.visualstudio.com/
 
 ## Install git
 
