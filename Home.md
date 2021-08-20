@@ -9,7 +9,7 @@ This wiki is the home of resources for getting started with (programmatic) data 
 - [Getting Started with R & RStudio](https://github.com/bcgov/bcgov-data-science-resources/wiki/Getting-Started-with-R-&-RStudio)
  - [Resources for Developing an R Package](https://github.com/bcgov/bcgov-data-science-resources/wiki/Resources-for-Developing-an-R-Package)
  - [Shiny: data visualization apps](https://github.com/bcgov/bcgov-data-science-resources/wiki/Shiny-apps)
--[Docker setup for R-studio](https://github.com/bcgov/bcgov-data-science-resources/wiki/Setting-up-a-docker-image-to-run-R-studio-(For-Windows-users))
+- [Docker setup for R-studio](https://github.com/bcgov/bcgov-data-science-resources/wiki/Setting-up-a-docker-image-to-run-R-studio-(For-Windows-users))
 
 ### Python
  - [Getting Started with Python](https://github.com/bcgov/bcgov-data-science-resources/wiki/Getting-Started-with-Python)
