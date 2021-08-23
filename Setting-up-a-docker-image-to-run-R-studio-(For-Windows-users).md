@@ -1,17 +1,13 @@
 
-```{r setup, include=FALSE}
-knitr::opts_chunk$set(echo = TRUE)
-```
-
-## Setting up Docker Image to run R-studio on a Windows machine
+## Setting up Docker Image to run RStudio on a Windows machine
 
 **Big thank-you to Colin Chisolm (UNBC/Aleza Lake Research forest) for helping me with the set up.** 
 
-This process will set up a linux instance on your Microsoft machine (not tested for apple). This provides the ability to dual boot and use linux directly within your machine. You do not need to define the storage size as this acts as a expandible set up. 
+This process will set up the Windows Subsystem for Linux (WSL) on your Microsoft machine. This provides the ability to use Linux distributions directly within Windows. 
 
 Steps 
 
-1.	**Set up the linux instance and download a linux platform (ie. Ubuntu)**
+1.	**Set up WSL and download a linux platform (i.e. Ubuntu)**
 I used these [steps](https://docs.microsoft.com/en-us/windows/wsl/install-win10) for the detailed version with Ubuntu 18.04 (installed on April 2020) 
 
 
@@ -25,21 +21,20 @@ UNIX password: rocker
 
 
 4.	**Set up the file paths to link your local machine and virtual machine**. 
-This will mirror the links from your Microsoft machine to the linux side and will ensure that outputs are directed to correct location. Ie you don’t need to transfer files back and forth as they both point to the same file location. When setting this up remember that filepaths for the Microsoft side you need to use the prefix mnt. 
+This will mirror the links from your Microsoft machine to the linux side and will ensure that outputs are directed to correct location. This way you don’t need to transfer files back and forth as they both point to the same file location. When setting this up remember that filepaths for the Microsoft side you need to use the prefix mnt. 
 
-Open Ubunto and create an image: ** if using BCGOV network need to use the powershell as ADMIN (windows-x key).
+Open Ubuntu and create an image: ** if using BCGOV network need to use the Windows PowerShell as ADMIN (windows-x key).
  
  
-The example below shows the commands to use based on linking the folder  (d:/PEM_DATA/BEC_DevExchange_Work folder). Note you will need to adjust this to your needs.
+The example below shows the commands to use based on linking the folder  (`d:/PEM_DATA/BEC_DevExchange_Work folder`). Note you will need to adjust this to your needs.
 
-```{r, eval = FALSE}
-# if using the windows power shell 
-
+#### Using the windows power shell
+```
 docker run --name rockergeo -d -v d:\PEM_DATA\BEC_DevExchange_Work:/home/rstudio/BEC_DevExchange_Work -e ROOT=TRUE -e PASSWORD=rocker -p 8787:8787 rocker/geospatial
+```
 
-
-# if using Ubuntu command line - use the linex filepaths 
-
+#### Using Ubuntu command line and WSL - use the linux filepaths 
+```
 docker run --name RockerG -d -v /mnt/c/workspace/:/home/rstudio/dworkspace/ -v /mnt/d/PEM_DATA/BEC_DevExchange_Work:/home/rstudio/BEC_DevExchange_Work/ -e ROOT=TRUE -e PASSWORD=rocker -p 8787:8787 rocker/geospatial
 
 ```
@@ -52,23 +47,22 @@ Now you are all set up and ready to go!
 
 
 
-5.**To use R-studio** 
-To open an instance of R-studio open the docker desktop and select the instance you created. Aternatively type in a browser directly [http://localhost:8787].
+5.**To use RStudio** 
+To open an instance of RStudio open the docker desktop and select the instance you created. Alternatively type in a browser directly [http://localhost:8787].
 You will be prompted for a user and password. Make sure to use the password you used for your unix passwork (i.e. step 1)
 
 User =  rstudio, 
 password = rocker (*or whatever you selected as your unix password from step1)
 
 
-Once in the R studio session ensure you open the r.proj file to make sure the filepath match. You should see the files structure mirrored in the files for the folder you pointed to above. If you don’t see any files (where there should be files – go back and check the line of code which specifies the linked locations). This can be very picky!  
+Once in the RStudio session ensure you open the .Rproj file to make sure the filepath match. You should see the files structure mirrored in the files for the folder you pointed to above. If you don’t see any files (where there should be files – go back and check the line of code which specifies the linked locations). This can be very picky!  
 
 
  
 ### **Other tips**: 
 •	To assess the command line in docker you can use the following commands in the Windows Powershell window
 
-```{r, eval = FALSE}
-
+```
 Docker ps (to see what is running)
 Docker stop rockergeo     (or name of instance)
 Docker run  (to run a docker instance)
@@ -77,10 +71,8 @@ Docker run  (to run a docker instance)
 
 Note this is preloaded with a number of packages. If you update more they will be retained in the instance, but if you need to delete the instance and start again you will need to reload all the pakages not already on the georocker instance. Note there is a way to create your own personal instance… yet to be worked out 
 
-If you need to update packages in the R-studio terminal tab type: 
+If you need to update packages in the RStudio terminal tab type: 
 
-```{r, eval = FALSE}
-
+```
 sudo apt-get install update
-
 ```
